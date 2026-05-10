@@ -1,0 +1,565 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.6408,
+                    12.9784
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Toit Brewpub",
+                "cuisine": "Continental",
+                "address": "298, 100 Feet Road, Indiranagar",
+                "phone": "+91-80-25209090",
+                "rating": 4.4
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.5848,
+                    12.9508
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "MTR 1924",
+                "cuisine": "South Indian",
+                "address": "14, Lalbagh Road, Basavanagudi",
+                "phone": "+91-80-22220022",
+                "rating": 4.5
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.6245,
+                    12.9352
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Truffles",
+                "cuisine": "Burgers",
+                "address": "36, St Marks Road, Koramangala",
+                "phone": "+91-80-41150303",
+                "rating": 4.3
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.6098,
+                    12.9717
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Meghana Foods",
+                "cuisine": "Biryani",
+                "address": "107, Residency Road, MG Road",
+                "phone": "+91-80-22111851",
+                "rating": 4.6
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.5955,
+                    12.9719
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Punjab Grill",
+                "cuisine": "North Indian",
+                "address": "UB City, Vittal Mallya Road",
+                "phone": "+91-80-45011555",
+                "rating": 4.2
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.7501,
+                    12.9731
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Byg Brewski",
+                "cuisine": "Continental",
+                "address": "Whitefield Road, Kadugodi",
+                "phone": "+91-80-49652200",
+                "rating": 4.3
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.5719,
+                    12.9416
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Vidyarthi Bhavan",
+                "cuisine": "South Indian",
+                "address": "32, Gandhi Bazaar Main Rd, Basavangudi",
+                "phone": "+91-80-26677588",
+                "rating": 4.5
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.6034,
+                    12.9762
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Empire Restaurant",
+                "cuisine": "Kebabs",
+                "address": "36, Church Street, MG Road",
+                "phone": "+91-80-25585956",
+                "rating": 4.1
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.7001,
+                    12.9591
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "The Black Pearl",
+                "cuisine": "Seafood",
+                "address": "Marathahalli Bridge, Outer Ring Road",
+                "phone": "+91-80-42116543",
+                "rating": 4.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    77.6051,
+                    12.9741
+                ]
+            },
+            "properties": {
+                "collection": "restaurants",
+                "name": "Koshys Restaurant",
+                "cuisine": "Multi-cuisine",
+                "address": "39, St Marks Road, Central Bengaluru",
+                "phone": "+91-80-22211609",
+                "rating": 4.2
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.6288,
+                            12.9684
+                        ],
+                        [
+                            77.6528,
+                            12.9684
+                        ],
+                        [
+                            77.6528,
+                            12.9884
+                        ],
+                        [
+                            77.6288,
+                            12.9884
+                        ],
+                        [
+                            77.6288,
+                            12.9684
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Toit Brewpub — express zone",
+                "restaurant_name": "Toit Brewpub",
+                "tier": "express",
+                "min_order_amt": 150,
+                "delivery_fee": 29
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.5668,
+                            12.9328
+                        ],
+                        [
+                            77.6028,
+                            12.9328
+                        ],
+                        [
+                            77.6028,
+                            12.9688
+                        ],
+                        [
+                            77.5668,
+                            12.9688
+                        ],
+                        [
+                            77.5668,
+                            12.9328
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "MTR 1924 — standard zone",
+                "restaurant_name": "MTR 1924",
+                "tier": "standard",
+                "min_order_amt": 200,
+                "delivery_fee": 49
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.6155,
+                            12.9262
+                        ],
+                        [
+                            77.6335,
+                            12.9262
+                        ],
+                        [
+                            77.6335,
+                            12.9442
+                        ],
+                        [
+                            77.6155,
+                            12.9442
+                        ],
+                        [
+                            77.6155,
+                            12.9262
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Truffles — express zone",
+                "restaurant_name": "Truffles",
+                "tier": "express",
+                "min_order_amt": 99,
+                "delivery_fee": 19
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.5848,
+                            12.9467
+                        ],
+                        [
+                            77.6348,
+                            12.9467
+                        ],
+                        [
+                            77.6348,
+                            12.9967
+                        ],
+                        [
+                            77.5848,
+                            12.9967
+                        ],
+                        [
+                            77.5848,
+                            12.9467
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Meghana Foods — extended zone",
+                "restaurant_name": "Meghana Foods",
+                "tier": "extended",
+                "min_order_amt": 300,
+                "delivery_fee": 59
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.5805,
+                            12.9569
+                        ],
+                        [
+                            77.6105,
+                            12.9569
+                        ],
+                        [
+                            77.6105,
+                            12.9869
+                        ],
+                        [
+                            77.5805,
+                            12.9869
+                        ],
+                        [
+                            77.5805,
+                            12.9569
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Punjab Grill — standard zone",
+                "restaurant_name": "Punjab Grill",
+                "tier": "standard",
+                "min_order_amt": 250,
+                "delivery_fee": 39
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.7381,
+                            12.9611
+                        ],
+                        [
+                            77.7621,
+                            12.9611
+                        ],
+                        [
+                            77.7621,
+                            12.9851
+                        ],
+                        [
+                            77.7381,
+                            12.9851
+                        ],
+                        [
+                            77.7381,
+                            12.9611
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Byg Brewski — express zone",
+                "restaurant_name": "Byg Brewski",
+                "tier": "express",
+                "min_order_amt": 199,
+                "delivery_fee": 29
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.5579,
+                            12.9276
+                        ],
+                        [
+                            77.5859,
+                            12.9276
+                        ],
+                        [
+                            77.5859,
+                            12.9556
+                        ],
+                        [
+                            77.5579,
+                            12.9556
+                        ],
+                        [
+                            77.5579,
+                            12.9276
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Vidyarthi Bhavan — standard zone",
+                "restaurant_name": "Vidyarthi Bhavan",
+                "tier": "standard",
+                "min_order_amt": 100,
+                "delivery_fee": 20
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.5924,
+                            12.9652
+                        ],
+                        [
+                            77.6144,
+                            12.9652
+                        ],
+                        [
+                            77.6144,
+                            12.9872
+                        ],
+                        [
+                            77.5924,
+                            12.9872
+                        ],
+                        [
+                            77.5924,
+                            12.9652
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Empire Restaurant — express zone",
+                "restaurant_name": "Empire Restaurant",
+                "tier": "express",
+                "min_order_amt": 149,
+                "delivery_fee": 25
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.6781,
+                            12.9371
+                        ],
+                        [
+                            77.7221,
+                            12.9371
+                        ],
+                        [
+                            77.7221,
+                            12.9811
+                        ],
+                        [
+                            77.6781,
+                            12.9811
+                        ],
+                        [
+                            77.6781,
+                            12.9371
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "The Black Pearl — extended zone",
+                "restaurant_name": "The Black Pearl",
+                "tier": "extended",
+                "min_order_amt": 350,
+                "delivery_fee": 69
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            77.5891,
+                            12.9581
+                        ],
+                        [
+                            77.6211,
+                            12.9581
+                        ],
+                        [
+                            77.6211,
+                            12.9901
+                        ],
+                        [
+                            77.5891,
+                            12.9901
+                        ],
+                        [
+                            77.5891,
+                            12.9581
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "collection": "delivery_zones",
+                "zone_name": "Koshys Restaurant — standard zone",
+                "restaurant_name": "Koshys Restaurant",
+                "tier": "standard",
+                "min_order_amt": 175,
+                "delivery_fee": 35
+            }
+        }
+    ]
+}
